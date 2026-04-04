@@ -1,0 +1,1 @@
+- [x] Step 1: Add \"use client\" to app/layout.tsx and update providers

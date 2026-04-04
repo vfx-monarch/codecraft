@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/paths/page": "app/paths/page.js",
+  "/paths/[slug]/page": "app/paths/[slug]/page.js",
+  "/sign-in/[[...sign-in]]/page": "app/sign-in/[[...sign-in]]/page.js",
+  "/courses/page": "app/courses/page.js",
+  "/page": "app/page.js"
+}

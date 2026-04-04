@@ -1,0 +1,19 @@
+{
+    "snyk.advanced.autoSelectOrganization": true,
+    "cSpell.words": [
+        "cybervault",
+        "Footprinting",
+        "Glassdoor",
+        "Hashcat",
+        "lowlight",
+        "Metasploit",
+        "Nmap",
+        "OSCP",
+        "posthog",
+        "SIEM",
+        "Signups",
+        "supabase",
+        "Tcpdump",
+        "Wireshark"
+    ]
+}

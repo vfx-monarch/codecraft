@@ -1,0 +1,44 @@
+ {
+  "name": "cybervault",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@clerk/nextjs": "^5.0.0",
+    "@pinecone-database/pinecone": "^2.2.0",
+    "@react-email/components": "^0.0.19",
+    "@sentry/nextjs": "^8.55.0",
+    "@supabase/ssr": "^0.3.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.378.0",
+    "next": "^15.1.0",
+    "openai": "^4.47.0",
+    "posthog-js": "^1.136.0",
+    "posthog-node": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-email": "^2.1.0",
+    "resend": "^3.2.0",
+    "stripe": "^15.0.0",
+    "supabase": "^1.163.0",
+    "tailwind-merge": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "15.1.0",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "typescript": "^5.4.0"
+  }
+}

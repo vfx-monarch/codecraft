@@ -1,0 +1,54 @@
+{
+  "node": {
+    "7fa6f84a3119ad0a3ce1ebf49e9feed337df898d53": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/about/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/services/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/paths/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/paths/[slug]/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/courses/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/sign-in/[[...sign-in]]/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/_not-found/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%2C%5B%7B%22id%22%3A%227fa6f84a3119ad0a3ce1ebf49e9feed337df898d53%22%2C%22exportedName%22%3A%22invalidateCacheAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CAdmin%5C%5COneDrive%5C%5CDesktop%5C%5CNew%20folder%20(2)%5C%5Cnode_modules%5C%5C%40clerk%5C%5Cnextjs%5C%5Cdist%5C%5Cesm%5C%5Capp-router%5C%5Cserver-actions.js%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser",
+        "app/about/page": "action-browser",
+        "app/services/page": "action-browser",
+        "app/paths/page": "action-browser",
+        "app/paths/[slug]/page": "action-browser",
+        "app/courses/page": "action-browser",
+        "app/sign-in/[[...sign-in]]/page": "action-browser",
+        "app/_not-found/page": "action-browser"
+      },
+      "filename": "../C:\\Users\\Admin\\OneDrive\\Desktop\\New folder (2)\\node_modules\\@clerk\\nextjs\\dist\\esm\\app-router\\server-actions.js",
+      "exportedName": "invalidateCacheAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "8RH52vCPciKOI8BOrdtzs4clkJ6YvpkgtPH1plgIOSo="
+}
