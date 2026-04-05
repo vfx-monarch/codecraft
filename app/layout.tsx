@@ -1,4 +1,5 @@
-"use client";\nimport type { Metadata } from "next";
+import type { Metadata } from "next";
+import React, { Suspense } from "react";
 import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
 import { PostHogProvider } from "@/components/providers/posthog-provider";
@@ -45,10 +46,15 @@ export default function RootLayout({
     >
       <html lang="en" className="dark">
         <body suppressHydrationWarning>
-          <Navigation />
-          <PostHogProvider>{children}</PostHogProvider>
+          <Suspense fallback={<div className="flex items-center justify-center h-32 bg-background text-foreground">Loading navigation...</div>}>
+            <Navigation />
+          </Suspense>
+          <Suspense fallback={null}>
+            <PostHogProvider>{children}</PostHogProvider>
+          </Suspense>
         </body>
       </html>
     </ClerkProvider>
   );
 }
+
